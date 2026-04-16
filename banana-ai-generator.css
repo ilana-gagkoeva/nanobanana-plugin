@@ -1,0 +1,44 @@
+.banana-ai-box {
+    max-width: 640px;
+    padding: 24px;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    background: #fff;
+}
+
+.banana-ai-box label {
+    display: block;
+    margin-top: 16px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.banana-ai-box textarea,
+.banana-ai-box select,
+.banana-ai-box input[type="file"] {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.banana-ai-box button {
+    margin-top: 18px;
+    padding: 10px 18px;
+    cursor: pointer;
+}
+
+.banana-ai-box button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#banana-ai-status {
+    margin-top: 16px;
+    font-weight: 600;
+}
+
+#banana-ai-result img {
+    margin-top: 16px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
