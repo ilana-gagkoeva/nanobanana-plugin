@@ -35,18 +35,6 @@ Add this shortcode to any WordPress page:
 6. Add your Banana/NanoBanana API key.
 7. Add the shortcode to a page.
 
-## Plugin Structure
-
-banana-ai-generator/
-├── assets/
-│   ├── css/
-│   │   └── banana-ai-generator.css
-│   └── js/
-│       └── banana-ai-generator.js
-├── banana-ai-generator.php
-├── README.md
-├── .gitignore
-└── LICENSE
 
 ## API Key Security
 
